@@ -1,6 +1,6 @@
 <h1 align="center" style="border-bottom: none;"><b style = "color: #f2c4cd">Hi , I'm Karen Mora </b><img src="./gifs/giphy.gif" width="45" alt="Descripción" style="display: block; margin: 0 auto;"></h1>
 <p align="center">
-  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩
+  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩
 </p>
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=EE91B2&size=25&center=true&vCenter=true&width=600&height=100&lines=Karen+Tatyana+Mora+Arevalo..&hearts;++;Self-taught,;TechLover..&hearts;++;System+Engineer+Student,;Active+Learner/Researcher,;Love+to+learn+new+stuffs..<3,;Love+to+design+new+things."></a>
