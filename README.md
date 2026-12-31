@@ -15,7 +15,7 @@ hspace="20"
 vspace="15"/>
 
 <img src="./gifs/yoda.gif" width="100px" alt="Waving"
-hspace="35"
+hspace="100"
 vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me***</b></h3>
 
 <p align="center">
