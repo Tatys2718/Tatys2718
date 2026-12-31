@@ -20,7 +20,7 @@ vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me*
   ✦ ─────── ✦ ─────── ✦─────── ✦ ─────── ✦─────── ✦
 </p>
 
-<p align = "Justify">I am an undergraduate Engineering student at university of Magdalena from Santa Marta. C, C++, Python, Java, and SQL, are the languages I am good at. I love to design new things, it doesn't matter what I have to design for example I can design a data base or an architecture, actually I love to design and to organice data also learn and build something new, productive, innovative and creative.</p>
+<p align = "Justify">I am an undergraduate Engineering student at university of Magdalena from Santa Marta, Colombia. C, C++, Python, Java, and SQL, are the languages I am good at. I love to design new things, it doesn't matter what I have to design for example I can design a data base or an architecture, actually I love to design and to organice data also learn and build something new, productive, innovative and creative.</p>
 
 ***I am interested in Data analysis, image analysis, diffusion models, and learn new things...***
 
@@ -36,6 +36,10 @@ vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me*
 ♡ <img src="./img/askMe.png" width = "35"> : Ask me about anything, I am happy to help, only if the ball is in my court!😉<br>
 </p>
 ♡ Outside tech, 📖 I love to read books, manhwas and comics, 🖌️ do and design my own clothes, 🎵 listen to music and also play it in my guitar, also I love to watch superhero movies, star wars movies, korean series and more... 
+
+<p align="center">
+  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
+</p>
 
 ### Databases that I am currently working on:
 
@@ -61,6 +65,10 @@ vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me*
 
 ### CHECK OUT MY SOCIAL MEDIA
 
+<p align="center">
+  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
+</p>
+
 <a href= "https://www.instagram.com/tatis2718/?hl=es-la">
   <img src= "https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
 </a>
@@ -68,8 +76,24 @@ vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me*
   <img src= "https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white">
 </a>
 
+### GitHub stats:
+<p align="center">
+  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
+</p>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tatys2718&theme=material-palenight" height="250"/>
+</div>
+
 ### MY PROYECTS
+
+<p align="center">
+  ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
+</p>
+
 <img src="./gifs/proyects.gif" width="150" alt="hands"
 hspace="205"
 vspace="5">
+
+
 
