@@ -10,12 +10,10 @@
   ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
 </p>
 
-<img align="right" width=300px alt="spidypool" src="./gifs/mp3.gif"
-hspace="20"
-vspace="15"/>
+<img align="right" width=300px alt="spidypool" src="./gifs/mp3.gif"/>
 
 <img src="./gifs/yoda.gif" width="100px" alt="Waving"
-hspace="100"
+hspace="205"
 vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me***</b></h3>
 
 <p align="center">
@@ -39,6 +37,39 @@ vspace="5"/><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me*
 </p>
 ♡ Outside tech, 📖 I love to read books, manhwas and comics, 🖌️ do and design my own clothes, 🎵 listen to music and also play it in my guitar, also I love to watch superhero movies, star wars movies, korean series and more... 
 
-### MY PROYECTS 
-<img src="./gifs/proyects.gif" width="150" alt="Waving"
-style="margin-left: 200px;">
+### Databases that I am currently working on:
+
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Backend
+
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+
+### Here's the languages that I am currently working on:
+
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Other tools that I use
+
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-%23035a7d.svg?style=for-the-badge&logo=kaggle&logoColor=white)
+
+### CHECK OUT MY SOCIAL MEDIA
+
+<a href= "https://www.instagram.com/tatis2718/?hl=es-la">
+  <img src= "https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
+</a>
+<a href="https://co.pinterest.com/mora37597/">
+  <img src= "https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white">
+</a>
+
+### MY PROYECTS
+<img src="./gifs/proyects.gif" width="150" alt="hands"
+hspace="205"
+vspace="5">
+
