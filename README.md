@@ -10,7 +10,8 @@
   ⋆｡°✩ ───────── ✩°｡⋆─────────⋆｡°✩ ──────── ✩°｡⋆───────⋆｡°✩⋆───────⋆｡°✩⋆─────────⋆｡
 </p>
 
-<img align="right" width=300px alt="Unicorn" src="./gifs/mp3.gif" />
+<img align="right" width=300px alt="spidypool" src="./gifs/mp3.gif"
+style="margin-left: 20px; margin-top: 10px;">
 
 <img src="./gifs/yoda.gif" width="100px" alt="Waving"
 style="margin-left: 55px;"><h3 align = "center"><b style = "color: #f2c4cd"> &nbsp;***About me***</b></h3>
